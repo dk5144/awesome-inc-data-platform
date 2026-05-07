@@ -1,0 +1,11 @@
+ USE awesome_inc_oltp;
+SELECT COUNT(*) AS dim_date_count FROM dim_date;
+SELECT COUNT(*) AS dim_customer_count FROM dim_customer;
+SELECT COUNT(*) AS dim_product_count FROM dim_product;
+SELECT COUNT(*) AS dim_return_status_count FROM dim_return_status;
+SELECT COUNT(*) AS fact_sales_count FROM fact_sales;
+SELECT * FROM dim_date LIMIT 5;
+SELECT * FROM dim_customer LIMIT 5;
+SELECT * FROM dim_product LIMIT 5;
+SELECT * FROM dim_return_status LIMIT 5;
+SELECT * FROM fact_sales LIMIT 5;
